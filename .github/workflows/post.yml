@@ -2,6 +2,7 @@ name: post
 on:
   schedule: [{cron: '7,22,37,52 * * * *'}]
   workflow_dispatch:
+    inputs: {prepare: {type: boolean, default: false}}
 permissions: {contents: write}
 concurrency: {group: post, cancel-in-progress: false}
 jobs:
@@ -13,5 +14,5 @@ jobs:
       - run: |
           git config user.name autopost
           git config user.email autopost@users.noreply.github.com
-          python3 post.py
+          python3 post.py ${{ inputs.prepare && '--prepare' || '' }}
         env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}'}
