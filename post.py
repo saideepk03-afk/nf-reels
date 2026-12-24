@@ -20,7 +20,7 @@ def save(msg):
 def validate():
     ids=[i['id'] for i in Q['posts']];assert len(ids)==len(set(ids)),'duplicate ids'
     for i in Q['posts']:
-        assert datetime.fromisoformat(i['at']).tzinfo,i['id']+': time needs a timezone';assert i['video'].startswith(('https://','http://127.0.0.1')),i['id'];assert 0<len(i['caption'])<=2200 and i['caption'].count('#')<=5,i['id']
+        assert datetime.fromisoformat(i['at']).tzinfo,i['id']+': time needs a timezone';assert i['video'].startswith(('https://','http://127.0.0.1')),i['id'];assert 0<len(i['caption'])<=2200 and i['caption'].count('#')<=5,i['id'];assert isinstance(i.get('cover_ms',0),int),i['id']
 def account():
     a=api('GET','me/assigned_instagram_accounts',fields='id,username').get('data',[]);m=[x for x in a if x.get('username')==Q['account']]
     if not m:raise Bad(f"this key cannot see {Q['account']} (it sees: {', '.join(x.get('username','?') for x in a) or 'no accounts'})")
@@ -43,7 +43,7 @@ def finish(i,me):
 def create(i,me):
     s=S.setdefault(i['id'],{'status':'pending','tries':0})
     if not s.get('container'):
-        s['container']=api('POST',f'{me}/media',media_type='REELS',video_url=i['video'],caption=i['caption'],is_ai_generated='true',share_to_feed='true')['id'];save('preparing '+i['id'])
+        s['container']=api('POST',f'{me}/media',media_type='REELS',video_url=i['video'],caption=i['caption'],is_ai_generated='true',share_to_feed='true',**({'thumb_offset':i['cover_ms']} if i.get('cover_ms') else {}))['id'];save('preparing '+i['id'])
     return s
 def prepare(): # loads the next reel into Instagram WITHOUT publishing it
     validate();i=next(i for i in sorted(Q['posts'],key=lambda i:datetime.fromisoformat(i['at'])) if S.get(i['id'],{}).get('status') not in('posted','failed'))
