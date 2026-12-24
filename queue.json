@@ -1,6 +1,6 @@
 {
  "account": "notfilmed.tv",
- "live": false,
+ "live": true,
  "min_gap_minutes": 45,
  "posts": [
   {
