@@ -1,0 +1,17 @@
+name: post
+on:
+  schedule: [{cron: '7,22,37,52 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: post, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name autopost
+          git config user.email autopost@users.noreply.github.com
+          python3 post.py
+        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}'}
