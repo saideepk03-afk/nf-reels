@@ -90,12 +90,12 @@
    "cover_ms": 11000
   },
   {
-   "id": "10-the-ticket",
+   "id": "22-hide-and-seek-2",
    "at": "2026-12-27T15:45:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
-   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
-   "cover_ms": 11300
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/22-hide-and-seek-2.mp4",
+   "caption": "PART 2. You voted HIDE. It saved you... or did it? 👀 TRUST or OUT? Your vote decides Part 3.\n\nPart 1 is on our page 👉 @notfilmed.tv\n\n#scarystories #animation #mystery #storytime #part2",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/22-hide-and-seek-2.jpg",
+   "cover_ms": 33700
   },
   {
    "id": "17-nobody-tell-alex",
@@ -144,6 +144,14 @@
    "caption": "Five cameras. One rule: if camera 6 turns on, don't look. 📹\n\nThere is no camera 6.\n\nNight 1. OPEN the door or TRUST the note? Comment below. Night 2 shows both endings.\n\nSend this to the friend who would open the door.\n\n#interactivestory #scarystories #animation #mystery #youdecide",
    "cover_ms": 7500,
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/15-camera-6-night-1.jpg"
+  },
+  {
+   "id": "10-the-ticket",
+   "at": "2026-12-30T09:00:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
+   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
+   "cover_ms": 11300
   }
  ]
 }
