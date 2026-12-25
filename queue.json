@@ -50,12 +50,12 @@
    "cover_ms": 5400
   },
   {
-   "id": "8-the-interview",
+   "id": "20-the-wedding-2",
    "at": "2026-12-26T15:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/8-the-interview.mp4",
-   "caption": "Your best friend lied. So did you. 💼 TELL or COVER? Your vote decides Part 2.\n\n#whatwouldyoudo #jobinterview #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/8-the-interview.jpg",
-   "cover_ms": 22700
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/20-the-wedding-2.mp4",
+   "caption": "PART 2. You voted TELL. He already knew. 💍 SPEAK or SIT? Your vote decides Part 3.\n\nPart 1 is on our page 👉 @notfilmed.tv\n\n#whatwouldyoudo #wedding #animation #storytime #part2",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/20-the-wedding-2.jpg",
+   "cover_ms": 17600
   },
   {
    "id": "4-the-last-train",
@@ -66,12 +66,20 @@
    "cover_ms": 17000
   },
   {
-   "id": "10-the-ticket",
+   "id": "21-the-bridesmaid",
    "at": "2026-12-26T21:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
-   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
-   "cover_ms": 11300
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/21-the-bridesmaid.mp4",
+   "caption": "She's having his baby. He's kissing his ex. And you let her in. 👰 NOW or AFTER? Your vote decides Part 2.\n\n#whatwouldyoudo #bridesmaid #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/21-the-bridesmaid.jpg",
+   "cover_ms": 16400
+  },
+  {
+   "id": "8-the-interview",
+   "at": "2026-12-27T15:00:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/8-the-interview.mp4",
+   "caption": "Your best friend lied. So did you. 💼 TELL or COVER? Your vote decides Part 2.\n\n#whatwouldyoudo #jobinterview #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/8-the-interview.jpg",
+   "cover_ms": 22700
   },
   {
    "id": "9-the-taxi",
@@ -80,6 +88,14 @@
    "caption": "Your driver has arrived. So who's driving? 🚕 JUMP or CALL? Your vote decides Part 2.\n\n#scarystories #animation #mystery #storytime #whatwouldyoudo",
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/9-the-taxi.jpg",
    "cover_ms": 11000
+  },
+  {
+   "id": "10-the-ticket",
+   "at": "2026-12-27T21:00:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
+   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
+   "cover_ms": 11300
   },
   {
    "id": "11-dna-test",
