@@ -74,12 +74,12 @@
    "cover_ms": 30000
   },
   {
-   "id": "8-the-interview",
+   "id": "23-the-extra-plate",
    "at": "2026-12-27T09:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/8-the-interview.mp4",
-   "caption": "Your best friend lied. So did you. 💼 TELL or COVER? Your vote decides Part 2.\n\n#whatwouldyoudo #jobinterview #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/8-the-interview.jpg",
-   "cover_ms": 22700
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/23-the-extra-plate.mp4",
+   "caption": "Every night, Grandma sets one extra plate. \"He's just late,\" she says. 🍽️\n\nLike and comment PART 2, and stay tuned.\n\n#scarystories #storytime #animation #mystery #grandma",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/23-the-extra-plate.jpg",
+   "cover_ms": 12500
   },
   {
    "id": "9-the-taxi",
@@ -152,6 +152,14 @@
    "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
    "cover_ms": 11300
+  },
+  {
+   "id": "8-the-interview",
+   "at": "2026-12-30T12:30:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/8-the-interview.mp4",
+   "caption": "Your best friend lied. So did you. 💼 TELL or COVER? Your vote decides Part 2.\n\n#whatwouldyoudo #jobinterview #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/8-the-interview.jpg",
+   "cover_ms": 22700
   }
  ]
 }
