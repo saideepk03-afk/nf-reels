@@ -20,7 +20,7 @@ def save(msg):
 def validate():
     ids=[i['id'] for i in Q['posts']];assert len(ids)==len(set(ids)),'duplicate ids'
     for i in Q['posts']:
-        assert datetime.fromisoformat(i['at']).tzinfo,i['id']+': time needs a timezone';assert i['video'].startswith(('https://','http://127.0.0.1')),i['id'];assert 0<len(i['caption'])<=2200 and i['caption'].count('#')<=5,i['id'];assert isinstance(i.get('cover_ms',0),int),i['id'];assert i.get('cover','https://').startswith('https://'),i['id']
+        assert datetime.fromisoformat(i['at']).tzinfo,i['id']+': time needs a timezone';assert i['video'].startswith(('https://','http://127.0.0.1')),i['id'];assert 0<len(i['caption'])<=2200 and i['caption'].count('#')<=5,i['id'];assert isinstance(i.get('cover_ms',0),int),i['id'];assert i.get('cover','https://').startswith('https://'),i['id'];assert 'tell' not in i or (i['tell']['on'] in ids and i['tell']['text']),i['id']
 def account():
     a=api('GET','me/assigned_instagram_accounts',fields='id,username').get('data',[]);m=[x for x in a if x.get('username')==Q['account']]
     if not m:raise Bad(f"this key cannot see {Q['account']} (it sees: {', '.join(x.get('username','?') for x in a) or 'no accounts'})")
@@ -30,6 +30,13 @@ def check_key():
         me=account();api('GET',f'{me}/content_publishing_limit',fields='quota_usage')
     except (Bad,urllib.error.URLError,KeyError,TimeoutError) as e:print('KEY PROBLEM:',str(e)[:300]);sys.exit(1)
     print('Key works for',Q['account'],'and is allowed to post')
+def tell(i): # "Part X is out" comment on our own earlier reel. Can never stop or undo a post
+    t=i.get('tell');s=S[i['id']]
+    if not t or s.get('told'):return
+    try:s['told']=api('POST',f"{S[t['on']]['media']}/comments",message=t['text']).get('id','yes');print('COMMENTED on',t['on'])
+    except Exception as e:s['told']='failed: '+str(e)[:200];print('NO COMMENT on',t['on'],s['told'])
+    try:save('comment for '+i['id'])
+    except Exception as e:print('comment note not saved',str(e)[:200])
 def finish(i,me):
     s=S[i['id']];c=s['container']
     for _ in range(45):
@@ -39,7 +46,7 @@ def finish(i,me):
     if st=='PUBLISHED':s.update(status='posted',at=now.isoformat());save('posted '+i['id']);return print('already live:',i['id'])
     if st=='IN_PROGRESS':return print('still processing, next run continues:',i['id'])
     if st!='FINISHED':s.pop('container');raise Bad('Instagram could not use the video: '+st)
-    r=api('POST',f'{me}/media_publish',creation_id=c);s.update(status='posted',media=r['id'],at=datetime.now(timezone.utc).isoformat());save('posted '+i['id']);print('POSTED',i['id'])
+    r=api('POST',f'{me}/media_publish',creation_id=c);s.update(status='posted',media=r['id'],at=datetime.now(timezone.utc).isoformat());save('posted '+i['id']);print('POSTED',i['id']);tell(i)
 def create(i,me):
     s=S.setdefault(i['id'],{'status':'pending','tries':0})
     if not s.get('container'):
