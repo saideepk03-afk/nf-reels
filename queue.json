@@ -170,12 +170,12 @@
    }
   },
   {
-   "id": "10-the-ticket",
+   "id": "11-dna-test",
    "at": "2026-12-30T09:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
-   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
-   "cover_ms": 11300
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/11-dna-test.mp4",
+   "caption": "Your dad isn't your father. And he's making you breakfast. 🧬 ASK or HIDE? Your vote decides Part 2.\n\nFollow for Part 2 👉 @notfilmed.tv\n\n#whatwouldyoudo #familysecrets #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/11-dna-test.jpg",
+   "cover_ms": 9000
   },
   {
    "id": "8-the-interview",
@@ -186,12 +186,12 @@
    "cover_ms": 22700
   },
   {
-   "id": "17-nobody-tell-alex",
+   "id": "18-1000-a-night",
    "at": "2026-12-30T15:45:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/17-nobody-tell-alex.mp4",
-   "caption": "You get added to a group chat called \"Nobody Tell Alex\". You are Alex. 📱 OPEN the door or CALL Mum? Your vote decides Part 2.\n\n#storytime #interactivestory #mystery #animation #whatwouldyoudo",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/17-nobody-tell-alex.jpg",
-   "cover_ms": 28800
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/18-1000-a-night.mp4",
+   "caption": "€1,000 a night to sleep in an empty house. By night 4 it's €100,000. 💶 LEAVE or STAY? Your vote decides Part 2.\n\nFollow for Part 2 👉 @notfilmed.tv\n\n#interactivestory #suspense #storytime #animation #youdecide",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/18-1000-a-night.jpg",
+   "cover_ms": 13000
   },
   {
    "id": "9-the-taxi",
@@ -250,6 +250,22 @@
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/15-camera-6-night-1.jpg"
   },
   {
+   "id": "19-40-visits",
+   "at": "2027-01-02T12:30:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/19-40-visits.mp4",
+   "caption": "You don't have 20 years left with her. You have 40 visits. ☕\n\nSend this to someone who should call home today.\n\n#mum #family #lifelessons #animation #callyourmum",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/19-40-visits.jpg",
+   "cover_ms": 17200
+  },
+  {
+   "id": "17-nobody-tell-alex",
+   "at": "2027-01-02T15:45:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/17-nobody-tell-alex.mp4",
+   "caption": "You get added to a group chat called \"Nobody Tell Alex\". You are Alex. 📱 OPEN the door or CALL Mum? Your vote decides Part 2.\n\n#storytime #interactivestory #mystery #animation #whatwouldyoudo",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/17-nobody-tell-alex.jpg",
+   "cover_ms": 28800
+  },
+  {
    "id": "13-the-babysitter",
    "at": "2027-01-03T15:45:00+00:00",
    "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/13-the-babysitter.mp4",
@@ -272,6 +288,14 @@
    "caption": "You have 5 seconds to memorise this bedroom. Then 3 things change. 👀\n\nHow many did you find? Comment your number, then watch it again.\n\n#spotthedifference #memorytest #braintest #animation #mystery",
    "cover_ms": 12400,
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/16-3-things-changed.jpg"
+  },
+  {
+   "id": "10-the-ticket",
+   "at": "2027-01-04T15:45:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/10-the-ticket.mp4",
+   "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
+   "cover_ms": 11300
   }
  ]
 }
