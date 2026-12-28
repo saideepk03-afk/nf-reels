@@ -182,12 +182,12 @@
    "cover_ms": 22700
   },
   {
-   "id": "18-1000-a-night",
+   "id": "42-its-2026-again",
    "at": "2026-12-30T15:45:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/18-1000-a-night.mp4",
-   "caption": "€1,000 a night to sleep in an empty house. By night 4 it's €100,000. 💶 LEAVE or STAY? Your vote decides Part 2.\n\nFollow for Part 2 👉 @notfilmed.tv\n\n#interactivestory #suspense #storytime #animation #youdecide",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/18-1000-a-night.jpg",
-   "cover_ms": 13000
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/42-its-2026-again.mp4",
+   "caption": "Midnight. The big screen says 2026. Again. And only you remember what happens in March. 🎆\n\nLike and comment PART 2, and stay tuned 👉 @notfilmed.tv\n\n#newyear #timeloop #animation #storytime #plottwist",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/42-its-2026-again.jpg",
+   "cover_ms": 5200
   },
   {
    "id": "9-the-taxi",
@@ -198,12 +198,12 @@
    "cover_ms": 11000
   },
   {
-   "id": "21-the-bridesmaid",
+   "id": "40-your-bag-cant-cross",
    "at": "2026-12-31T12:30:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/21-the-bridesmaid.mp4",
-   "caption": "She's having his baby. He's kissing his ex. And you let her in. 👰 NOW or AFTER? Your vote decides Part 2.\n\n#whatwouldyoudo #bridesmaid #animation #storytime #interactivestory",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/21-the-bridesmaid.jpg",
-   "cover_ms": 16400
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/40-your-bag-cant-cross.mp4",
+   "caption": "You can cross into 2027. Your bag can't. What are you leaving behind? 🎒\n\nSend this to someone who had a hard year.\n\n#2026 #2027 #newyear #animation #lettinggo",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/40-your-bag-cant-cross.jpg",
+   "cover_ms": 5000
   },
   {
    "id": "14-whos-lying",
@@ -214,16 +214,12 @@
    "cover_ms": 7900
   },
   {
-   "id": "29-the-mirror-3",
+   "id": "41-who-lasts-the-year",
    "at": "2027-01-01T09:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/29-the-mirror-3.mp4",
-   "caption": "PART 3. If you see its face, you swap places. 🪞 Now watch Part 1 again. You'll see it differently.\n\nParts 1 and 2 are on our page 👉 @notfilmed.tv\n\n#scarystories #animation #mystery #storytime #part3",
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/29-the-mirror-3.jpg",
-   "cover_ms": 3000,
-   "tell": {
-    "on": "24-the-mirror-2",
-    "text": "PART 3 IS OUT 🔥 Watch it on our page 👉 @notfilmed.tv"
-   }
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/41-who-lasts-the-year.mp4",
+   "caption": "Four people. One promise. Only one is still going on day 365. 🏁 Which one are you?\n\nSend this to someone who starts today.\n\n#newyearsresolution #2027 #animation #relatable #motivation",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/41-who-lasts-the-year.jpg",
+   "cover_ms": 14700
   },
   {
    "id": "11-dna-test",
@@ -234,20 +230,24 @@
    "cover_ms": 9000
   },
   {
-   "id": "39-table-for-nine",
+   "id": "29-the-mirror-3",
    "at": "2027-01-01T15:45:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/29-the-mirror-3.mp4",
+   "caption": "PART 3. If you see its face, you swap places. 🪞 Now watch Part 1 again. You'll see it differently.\n\nParts 1 and 2 are on our page 👉 @notfilmed.tv\n\n#scarystories #animation #mystery #storytime #part3",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/29-the-mirror-3.jpg",
+   "cover_ms": 3000,
+   "tell": {
+    "on": "24-the-mirror-2",
+    "text": "PART 3 IS OUT 🔥 Watch it on our page 👉 @notfilmed.tv"
+   }
+  },
+  {
+   "id": "39-table-for-nine",
+   "at": "2027-01-02T09:00:00+00:00",
    "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/39-table-for-nine.mp4",
    "caption": "She booked a table for nine. Nobody came. 💔 WAITER or FAMILY? Your vote decides Part 2.\n\nFollow for Part 2 👉 @notfilmed.tv\n\n#family #karma #animation #storytime #plottwist",
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/39-table-for-nine.jpg",
    "cover_ms": 10900
-  },
-  {
-   "id": "15-camera-6-night-1",
-   "at": "2027-01-02T09:00:00+00:00",
-   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/15-camera-6-night-1.mp4",
-   "caption": "Five cameras. One rule: if camera 6 turns on, don't look. 📹\n\nThere is no camera 6.\n\nNight 1. OPEN the door or TRUST the note? Comment below. Your vote decides Night 2.\n\nSend this to the friend who would open the door.\n\n#interactivestory #scarystories #animation #mystery #youdecide",
-   "cover_ms": 7500,
-   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/15-camera-6-night-1.jpg"
   },
   {
    "id": "19-40-visits",
@@ -296,6 +296,30 @@
    "caption": "You're holding €1,000,000. It's his. 🎟️ TELL or HIDE? Your vote decides Part 2.\n\n#whatwouldyoudo #moraldilemma #animation #storytime #interactivestory",
    "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/10-the-ticket.jpg",
    "cover_ms": 11300
+  },
+  {
+   "id": "18-1000-a-night",
+   "at": "2027-01-05T12:30:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/18-1000-a-night.mp4",
+   "caption": "€1,000 a night to sleep in an empty house. By night 4 it's €100,000. 💶 LEAVE or STAY? Your vote decides Part 2.\n\nFollow for Part 2 👉 @notfilmed.tv\n\n#interactivestory #suspense #storytime #animation #youdecide",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/18-1000-a-night.jpg",
+   "cover_ms": 13000
+  },
+  {
+   "id": "21-the-bridesmaid",
+   "at": "2027-01-05T15:45:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/21-the-bridesmaid.mp4",
+   "caption": "She's having his baby. He's kissing his ex. And you let her in. 👰 NOW or AFTER? Your vote decides Part 2.\n\n#whatwouldyoudo #bridesmaid #animation #storytime #interactivestory",
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/21-the-bridesmaid.jpg",
+   "cover_ms": 16400
+  },
+  {
+   "id": "15-camera-6-night-1",
+   "at": "2027-01-06T09:00:00+00:00",
+   "video": "https://github.com/saideepk03-afk/nf-reels/releases/download/reels/15-camera-6-night-1.mp4",
+   "caption": "Five cameras. One rule: if camera 6 turns on, don't look. 📹\n\nThere is no camera 6.\n\nNight 1. OPEN the door or TRUST the note? Comment below. Your vote decides Night 2.\n\nSend this to the friend who would open the door.\n\n#interactivestory #scarystories #animation #mystery #youdecide",
+   "cover_ms": 7500,
+   "cover": "https://raw.githubusercontent.com/saideepk03-afk/nf-reels/main/covers/15-camera-6-night-1.jpg"
   }
  ]
 }
